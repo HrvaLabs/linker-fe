@@ -37,6 +37,7 @@
     "terser": "^5.51.4",
     "workbox-build": {
       "glob": "^14.0.9"
-    }
+    },
+    "css-what": "^8.1.0"
   }
 }
