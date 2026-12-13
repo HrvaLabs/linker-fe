@@ -34,8 +34,9 @@
       "astro": "$astro",
       "vite-plugin-pwa": "$vite-plugin-pwa"
     },
-    "glob": {
-      "minimatch": "^11.0.1"
+    "terser": "^5.51.4",
+    "workbox-build": {
+      "glob": "^14.0.9"
     }
   }
 }
